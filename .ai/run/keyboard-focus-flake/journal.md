@@ -2,3 +2,4 @@
 - 18:38Z result: 140 probe repeats, 33 failed / 107 passed; failures == All not rendered at Tab (33/33), passes == rendered (107/107). <app-board> host always present. --workers=1 failed more (25/40) than parallel (8/100). output/counts.md
 - 18:40Z result: forced race. CPU throttle x6: 0/40 fail (doesn't force it). Delaying the first second's setTimeout/rAF by 300 ms: 40/40 fail, all unrendered at Tab. Next: the fix in board.spec.ts
 - 18:44Z result: heading wait - 0/160 natural, 40/40 FAILED forced: header renders a pass before @switch content. Switched the wait to the All filter (brief's open decision): 0/160 natural on board.spec.ts, 0/40 forced (probe copy)
+- 18:44Z result: probe removed from e2e/ (copy kept as probe/focus-probe.spec.ts.txt - .spec.ts was picked up by Jest and failed deep once). verify deep green

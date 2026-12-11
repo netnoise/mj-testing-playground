@@ -1,6 +1,6 @@
 # Probe: was the `All` filter rendered when the first Tab arrived?
 
-`e2e/focus-probe.spec.ts` (throwaway): the keyboard test up to its first focus check, unchanged, plus an init script that
+`e2e/focus-probe.spec.ts` (throwaway, removed; a copy is in `probe/focus-probe.spec.ts.txt`): the keyboard test up to its first focus check, unchanged, plus an init script that
 records inside the page, on the first Tab keydown, whether `app-board .filters button` existed. Production build
 (`HARNESS_DEEP=1`), the e2e package's Chromium 1248, `--repeat-each=20`.
 
