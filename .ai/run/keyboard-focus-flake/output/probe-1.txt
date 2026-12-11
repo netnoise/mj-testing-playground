@@ -1,0 +1,197 @@
+
+Running 20 tests using 5 workers
+
+[1/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[2/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[3/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[4/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[5/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":96},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":104},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":99},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":97},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":106},"focusedAfter":"BUTTON"}
+
+[6/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[7/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[8/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[9/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[10/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":51},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":41},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":57},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":56},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":45},"focusedAfter":"BUTTON"}
+
+[11/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[12/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[13/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[14/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[15/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":45},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":57},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":47},"focusedAfter":"BUTTON"}
+
+[16/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[17/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[18/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":44},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":44},"focusedAfter":"BUTTON"}
+
+[19/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[20/20] [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":28},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"failed","atTab":{"allRendered":false,"boardRendered":true,"msSinceNavStart":41},"focusedAfter":"BODY"}
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"failed","atTab":{"allRendered":false,"boardRendered":true,"msSinceNavStart":39},"focusedAfter":"BODY"}
+
+  1) [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('button', { name: /^All/ })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('button', { name: /^All/ }) with timeout 5000ms
+      - waiting for getByRole('button', { name: /^All/ })
+        14 × locator resolved to <button type="button" aria-pressed="true" _ngcontent-ng-c1526245863="">…</button>
+           - unexpected value "inactive"
+
+
+      34 |   await page.keyboard.press('Tab');
+      35 |   const allFilter = page.getByRole('button', { name: /^All/ });
+    > 36 |   await expect(allFilter).toBeFocused();
+         |                           ^
+      37 | });
+      38 |
+        at /Users/emjot/dev/projects/mj-testing-playground/e2e/focus-probe.spec.ts:36:27
+
+    Error Context: test-results/focus-probe-probe-is-opera-349cf-rd-alone-first-focus-check--chromium-repeat11/error-context.md
+
+
+  2) [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('button', { name: /^All/ })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('button', { name: /^All/ }) with timeout 5000ms
+      - waiting for getByRole('button', { name: /^All/ })
+        14 × locator resolved to <button type="button" aria-pressed="true" _ngcontent-ng-c1526245863="">…</button>
+           - unexpected value "inactive"
+
+
+      34 |   await page.keyboard.press('Tab');
+      35 |   const allFilter = page.getByRole('button', { name: /^All/ });
+    > 36 |   await expect(allFilter).toBeFocused();
+         |                           ^
+      37 | });
+      38 |
+        at /Users/emjot/dev/projects/mj-testing-playground/e2e/focus-probe.spec.ts:36:27
+
+    Error Context: test-results/focus-probe-probe-is-opera-349cf-rd-alone-first-focus-check--chromium-repeat10/error-context.md
+
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"failed","atTab":{"allRendered":false,"boardRendered":true,"msSinceNavStart":28},"focusedAfter":"BODY"}
+
+  3) [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('button', { name: /^All/ })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('button', { name: /^All/ }) with timeout 5000ms
+      - waiting for getByRole('button', { name: /^All/ })
+        14 × locator resolved to <button type="button" aria-pressed="true" _ngcontent-ng-c1526245863="">…</button>
+           - unexpected value "inactive"
+
+
+      34 |   await page.keyboard.press('Tab');
+      35 |   const allFilter = page.getByRole('button', { name: /^All/ });
+    > 36 |   await expect(allFilter).toBeFocused();
+         |                           ^
+      37 | });
+      38 |
+        at /Users/emjot/dev/projects/mj-testing-playground/e2e/focus-probe.spec.ts:36:27
+
+    Error Context: test-results/focus-probe-probe-is-opera-349cf-rd-alone-first-focus-check--chromium-repeat16/error-context.md
+
+
+[chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"failed","atTab":{"allRendered":false,"boardRendered":true,"msSinceNavStart":25},"focusedAfter":"BODY"}
+
+  4) [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  getByRole('button', { name: /^All/ })
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" getByRole('button', { name: /^All/ }) with timeout 5000ms
+      - waiting for getByRole('button', { name: /^All/ })
+        14 × locator resolved to <button type="button" aria-pressed="true" _ngcontent-ng-c1526245863="">…</button>
+           - unexpected value "inactive"
+
+
+      34 |   await page.keyboard.press('Tab');
+      35 |   const allFilter = page.getByRole('button', { name: /^All/ });
+    > 36 |   await expect(allFilter).toBeFocused();
+         |                           ^
+      37 | });
+      38 |
+        at /Users/emjot/dev/projects/mj-testing-playground/e2e/focus-probe.spec.ts:36:27
+
+    Error Context: test-results/focus-probe-probe-is-opera-349cf-rd-alone-first-focus-check--chromium-repeat18/error-context.md
+
+
+  4 failed
+    [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+    [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+    [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+    [chromium] › focus-probe.spec.ts:31:5 › probe: is operable by keyboard alone (first focus check) 
+  16 passed (8.2s)

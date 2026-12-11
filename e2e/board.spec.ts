@@ -22,9 +22,13 @@ test('filters by severity and shows the details of a clicked incident', async ({
 
 test('is operable by keyboard alone, with a visible focus indicator', async ({ page }) => {
   await page.goto('/board');
+  const allFilter = page.getByRole('button', { name: /^All/ });
+  // goto resolves on `load`, which can come before Angular renders the board's body (the heading is drawn a
+  // pass earlier, so it is not enough to wait for). A Tab sent then lands on <body> and focus never reaches the
+  // filters: .ai/run/keyboard-focus-flake. A keyboard user can't Tab to a button they can't see yet either.
+  await expect(allFilter).toBeVisible();
 
   await page.keyboard.press('Tab');
-  const allFilter = page.getByRole('button', { name: /^All/ });
   await expect(allFilter).toBeFocused();
   await expect(allFilter).toHaveCSS('outline-style', 'solid');
   await expect(allFilter).toHaveCSS('outline-width', '2px');

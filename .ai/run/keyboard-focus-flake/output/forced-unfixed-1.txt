@@ -1,0 +1,84 @@
+
+Running 20 tests using 5 workers
+
+[1/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[2/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[3/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[4/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[5/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":271},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":272},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":273},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":272},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":263},"focusedAfter":"BUTTON"}
+
+[6/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[7/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[8/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[9/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[10/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":186},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":182},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":194},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":202},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":182},"focusedAfter":"BUTTON"}
+
+[11/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[12/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[13/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[14/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[15/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":197},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":214},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":197},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":170},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":191},"focusedAfter":"BUTTON"}
+
+[16/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[17/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[18/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[19/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[20/20] [chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":195},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":175},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":189},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":183},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:37:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"msSinceNavStart":179},"focusedAfter":"BUTTON"}
+
+  20 passed (4.3s)

@@ -1,0 +1,84 @@
+
+Running 20 tests using 5 workers
+
+[1/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[2/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[3/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[4/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[5/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":389},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":358},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":357},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":343},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":342},"focusedAfter":"BUTTON"}
+
+[6/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[7/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[8/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[9/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[10/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":371},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":379},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":376},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":376},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":381},"focusedAfter":"BUTTON"}
+
+[11/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[12/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[13/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[14/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[15/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":354},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":356},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":353},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":364},"focusedAfter":"BUTTON"}
+
+[16/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[17/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[18/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[19/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":843},"focusedAfter":"BUTTON"}
+
+[20/20] [chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":388},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":377},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":368},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":340},"focusedAfter":"BUTTON"}
+
+[chromium] › focus-probe.spec.ts:53:5 › probe: is operable by keyboard alone (first focus check)
+PROBE {"status":"passed","atTab":{"allRendered":true,"boardRendered":true,"headingRendered":true,"boardHtml":"<header _ngcontent-ng-c1526245863=\"\" class=\"board-header\"><h1 _ngcontent-ng-c1526245863=\"\">Incident Board</h1><p _ngcontent-ng-c1526245863=\"\" class=\"env\">env: fixtures</p></header><!----><!----><!----><!----><div _ngcontent-ng-c1526245863=\"\" role=\"group\" aria-label=\"Filter by severity\" class=\"filter","msSinceNavStart":826},"focusedAfter":"BUTTON"}
+
+  20 passed (5.0s)
