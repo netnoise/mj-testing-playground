@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "done",
   "opened_by": "open-run.sh",
   "started_at": "2026-12-11T18:35:06.054Z",
   "base_commit": "2998aa91df20b9284dd1c7e23768f2467bb8d821",
@@ -25,5 +25,6 @@
       "value": "e2e/focus-probe.spec.ts",
       "reason": "throwaway probe named in the brief's first Done-when box; deleted before the deep gate"
     }
-  ]
+  ],
+  "head_commit": "29c35178b64f00468aabe943a5f0e07bc50e73e3"
 }
