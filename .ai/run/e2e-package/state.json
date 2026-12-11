@@ -19,6 +19,7 @@
   "files_touched": [
     ".ai/harness/shots.sh",
     ".gitignore",
+    "CLAUDE.md",
     "e2e/package-lock.json",
     "e2e/package.json",
     "package-lock.json",
