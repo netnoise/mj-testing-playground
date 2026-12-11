@@ -18,10 +18,11 @@
 #   .github/workflows/ and verify/ - never e2e/ - so it wouldn't be REPORTED
 #   either. A file defining browser-test scope, invisible to both guards.
 #   This script creates no file under e2e/ at all.
-# - Drives the browser directly. @playwright/test@1.30.0 re-exports chromium
-#   from playwright-core (confirmed against the installed package at build
-#   time), and the matching browser revision is already on disk from normal
-#   e2e use. chromium.launch() -> setViewportSize() -> screenshot() needs no
+# - Drives the browser directly. @playwright/test re-exports chromium from
+#   playwright-core, and both it and its browser live in the e2e package
+#   (e2e/package.json, browser under e2e/node_modules), so the script runs
+#   node from e2e/ with the same PLAYWRIGHT_BROWSERS_PATH=0 as that package's
+#   scripts. chromium.launch() -> setViewportSize() -> screenshot() needs no
 #   test runner and no config.
 # - Serves the production build, not a dev server, on a port
 #   (SHOTS_PORT/argv[2]) other than serve-dist.mjs's own default 4200 - the
@@ -93,7 +94,7 @@ node -e "
   })();
 "
 
-node --input-type=module -e "
+(cd e2e && PLAYWRIGHT_BROWSERS_PATH=0 node --input-type=module -e "
 import { chromium } from '@playwright/test';
 const routes = '$ROUTES'.split(' ').filter(Boolean);
 const widths = [390, 768, 1440];
@@ -105,13 +106,13 @@ for (const route of routes) {
   for (const width of widths) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('http://localhost:$PORT' + route, { waitUntil: 'networkidle' });
-    await page.screenshot({ path: '$OUT/' + name + '-' + width + '.png', fullPage: true });
+    await page.screenshot({ path: '$ROOT/$OUT/' + name + '-' + width + '.png', fullPage: true });
     count++;
   }
   await page.close();
 }
 await browser.close();
 console.log(\`shots: wrote \${count} screenshot(s) for \${routes.length} route(s) to $OUT\`);
-"
+")
 
 echo "shots: done -> $OUT"

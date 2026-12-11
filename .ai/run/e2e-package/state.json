@@ -16,6 +16,15 @@
   ],
   "max_files": 30,
   "max_minutes": 90,
-  "files_touched": [],
+  "files_touched": [
+    ".ai/harness/shots.sh",
+    ".gitignore",
+    "e2e/package-lock.json",
+    "e2e/package.json",
+    "package-lock.json",
+    "package.json",
+    "playwright-report/index.html",
+    "test-results/.last-run.json"
+  ],
   "type": "feature"
 }

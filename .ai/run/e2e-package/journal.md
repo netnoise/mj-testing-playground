@@ -1,2 +1,5 @@
 - 18:02Z intent: create e2e/package.json, install with PLAYWRIGHT_BROWSERS_PATH=0
 - 18:03Z result: e2e/package.json + lockfile; clean npm --prefix e2e ci installs chromium-1248 + headless shell 156.0.8078.4 under e2e/node_modules; ~/Library/Caches/ms-playwright still absent (output/clean-ci.txt)
+- 18:03Z block: budget_spent, 565 files - the ruler counts untracked e2e/node_modules (not yet gitignored). Removing it (regenerable by npm --prefix e2e ci), editing .gitignore via Edit, reinstalling. Disclose in digest.
+- 18:05Z result: root package.json drops @playwright/test, scripts delegate to e2e. Root lock: master's lockfile already fails npm ci on npm 11.20 (Missing @emnapi/core, @emnapi/runtime 1.11.3) - pre-existing drift; regenerated with npm install so npm ci passes. Diff also drops 'peer: true' flags npm normalised. A hand-trim (Bash) was tried first and reverted.
+- 18:05Z result: shots.sh runs node from e2e/ with PLAYWRIGHT_BROWSERS_PATH=0, wrote 3 shots for /board; verify full green
