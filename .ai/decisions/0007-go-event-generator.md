@@ -79,3 +79,10 @@ concurrency produces evidence rather than flakiness. "Awkward in single-threaded
 Node" was not treated as a sufficient reason to build it first. This record's
 body is left as written.
 [`0008-klaxon-claims-to-hypotheses.md`](0008-klaxon-claims-to-hypotheses.md).
+
+## Correction — see 0009 (2026-12-11)
+The fake backend is a small Node server implementing the BFF's contract, not MSW. Scenarios are
+chosen by a cookie the fake reads, and Jest uses Angular's built-in HTTP test double. The
+requirement stands: the same specs must run against the fake and the real BFF without knowing which
+is serving. This record's body is left as written.
+[`0009-fake-backend-server-not-msw.md`](0009-fake-backend-server-not-msw.md).
