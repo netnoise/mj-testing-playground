@@ -1,0 +1,2 @@
+- 18:02Z intent: create e2e/package.json, install with PLAYWRIGHT_BROWSERS_PATH=0
+- 18:03Z result: e2e/package.json + lockfile; clean npm --prefix e2e ci installs chromium-1248 + headless shell 156.0.8078.4 under e2e/node_modules; ~/Library/Caches/ms-playwright still absent (output/clean-ci.txt)

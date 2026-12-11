@@ -1,0 +1,21 @@
+{
+  "status": "active",
+  "opened_by": "open-run.sh",
+  "started_at": "2026-12-11T18:02:38.228Z",
+  "base_commit": "8a1b696ee77215e6a4ee077c363f816cbea1ce3c",
+  "dirty_at_start": [],
+  "allowed_paths": [
+    "e2e/package.json",
+    "e2e/package-lock.json",
+    "package.json",
+    "package-lock.json",
+    ".ai/harness/shots.sh",
+    "CLAUDE.md",
+    ".gitignore",
+    ".ai/run/e2e-package/**"
+  ],
+  "max_files": 30,
+  "max_minutes": 90,
+  "files_touched": [],
+  "type": "feature"
+}
