@@ -1,0 +1,27 @@
+# proposed e2e/playwright.config.ts + verify.sh commands, scratch copy of e2e/, dist from npm run build, PW_CHROMIUM unset
+
+> test
+> PLAYWRIGHT_BROWSERS_PATH=0 playwright test smoke.spec.ts --reporter=line
+
+
+Running 2 tests using 2 workers
+
+[1/2] [chromium] › smoke.spec.ts:30:7 › / mounts with no uncaught error and a non-empty root
+[2/2] [chromium] › smoke.spec.ts:30:7 › /board mounts with no uncaught error and a non-empty root
+  2 passed (527ms)
+
+> test
+> PLAYWRIGHT_BROWSERS_PATH=0 playwright test board-ack.spec.ts board.spec.ts --reporter=line
+
+
+Running 8 tests using 5 workers
+
+[1/8] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[2/8] [chromium] › board.spec.ts:9:5 › filters by severity and shows the details of a clicked incident
+[3/8] [chromium] › board-ack.spec.ts:18:5 › acknowledging a live incident shows it as acknowledged, with no error
+[4/8] [chromium] › board-ack.spec.ts:29:5 › a failed acknowledgement is rolled back and reported
+[5/8] [chromium] › board.spec.ts:52:7 › non-happy states are reachable by URL and raise no errors › loading
+[6/8] [chromium] › board.spec.ts:60:7 › non-happy states are reachable by URL and raise no errors › empty
+[7/8] [chromium] › board.spec.ts:68:7 › non-happy states are reachable by URL and raise no errors › failed
+[8/8] [chromium] › board.spec.ts:76:7 › non-happy states are reachable by URL and raise no errors › stale keeps the table and says how old it is
+  8 passed (1.8s)

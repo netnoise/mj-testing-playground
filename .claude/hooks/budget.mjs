@@ -55,7 +55,7 @@ const input = parsed.tool_input ?? {};
 // This array is the single source of truth for the door-7 list - everything
 // else (docs, HARNESS.md, the design page) reads .ai/harness/gate-scope.json,
 // emitted below, rather than hand-keeping its own copy.
-const GATE_SCOPE = ['jest.config.js', 'setup-jest.ts', 'playwright.config.ts',
+const GATE_SCOPE = ['jest.config.js', 'setup-jest.ts', 'e2e/playwright.config.ts',
                     'eslint.config.js', 'angular.json', 'tsconfig*.json',
                     '.ai/harness/verify.sh', '.claude/hooks/budget.mjs',
                     '.claude/settings.json', '.ai/harness/lib.mjs'];

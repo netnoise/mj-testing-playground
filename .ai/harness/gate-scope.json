@@ -2,7 +2,7 @@
   "patterns": [
     "jest.config.js",
     "setup-jest.ts",
-    "playwright.config.ts",
+    "e2e/playwright.config.ts",
     "eslint.config.js",
     "angular.json",
     "tsconfig*.json",

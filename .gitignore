@@ -6,13 +6,14 @@
 /out-tsc
 /.angular
 /storybook-static
-/playwright-report
-/test-results
+/e2e/playwright-report
+/e2e/test-results
 # Only exists if Bazel was run
 /bazel-out
 
-# dependencies
+# dependencies (e2e/ is its own package, browser included)
 /node_modules
+/e2e/node_modules
 
 # profiling files
 chrome-profiler-events*.json

@@ -1,0 +1,12 @@
+{
+  "name": "mj-testing-playground-e2e",
+  "private": true,
+  "scripts": {
+    "postinstall": "PLAYWRIGHT_BROWSERS_PATH=0 playwright install chromium",
+    "test": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test",
+    "test:ui": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "~1.64.1"
+  }
+}

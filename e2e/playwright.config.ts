@@ -2,8 +2,10 @@ import { defineConfig, devices } from '@playwright/test';
 
 const DEEP = !!process.env['HARNESS_DEEP'];
 
+// This config lives in the e2e package (e2e/package.json), which installs Playwright and its browser
+// under e2e/node_modules. Paths below are relative to e2e/.
 export default defineConfig({
-  testDir: './e2e',
+  testDir: '.',
   fullyParallel: true,
   forbidOnly: !!process.env['CI'],
   retries: process.env['CI'] ? 2 : 0,
@@ -29,7 +31,7 @@ export default defineConfig({
   webServer: {
     // HARNESS_DEEP (set by verify.sh's smoke/deep tiers) points Playwright at
     // the actual production build via a zero-dependency static server
-    // (e2e/serve-dist.mjs) instead of `ng serve` - so a green run means the
+    // (serve-dist.mjs) instead of `ng serve` - so a green run means the
     // artifact `npm run build` produced actually executed, not a dev server
     // with its own live-reload client and its own runtime behavior.
     // docs/reviews/harness-v4.2-implementation-audit-2026-09-08.md §1.2.
@@ -40,7 +42,7 @@ export default defineConfig({
     // and turned out wrong (decision 0005 / the ui-shell-redesign retro).
     // Ordinary `npm run e2e` (no HARNESS_DEEP) is untouched - still `ng serve`
     // with reuse, for a fast local loop.
-    command: DEEP ? 'node e2e/serve-dist.mjs' : 'npm run start',
+    command: DEEP ? 'node serve-dist.mjs' : 'npm --prefix .. run start',
     url: 'http://localhost:4200',
     reuseExistingServer: DEEP ? false : !process.env['CI'],
   },

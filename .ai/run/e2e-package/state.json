@@ -1,0 +1,36 @@
+{
+  "status": "done",
+  "opened_by": "open-run.sh",
+  "started_at": "2026-12-11T18:02:38.228Z",
+  "base_commit": "8a1b696ee77215e6a4ee077c363f816cbea1ce3c",
+  "dirty_at_start": [],
+  "allowed_paths": [
+    "e2e/package.json",
+    "e2e/package-lock.json",
+    "package.json",
+    "package-lock.json",
+    ".ai/harness/shots.sh",
+    "CLAUDE.md",
+    ".gitignore",
+    ".ai/run/e2e-package/**"
+  ],
+  "max_files": 30,
+  "max_minutes": 90,
+  "files_touched": [
+    ".ai/harness/gate-scope.json",
+    ".ai/harness/shots.sh",
+    ".ai/harness/verify.sh",
+    ".claude/hooks/budget.mjs",
+    ".gitignore",
+    "CLAUDE.md",
+    "e2e/package-lock.json",
+    "e2e/package.json",
+    "e2e/playwright.config.ts",
+    "package-lock.json",
+    "package.json",
+    "playwright-report/index.html",
+    "test-results/.last-run.json"
+  ],
+  "type": "feature",
+  "head_commit": "cf7ebc02ee0ec8a6c4e9a1d436e39e6336cba9f5"
+}
