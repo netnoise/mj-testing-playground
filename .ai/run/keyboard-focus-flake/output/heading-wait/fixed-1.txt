@@ -1,0 +1,24 @@
+
+Running 20 tests using 5 workers
+
+[1/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[2/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[3/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[4/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[5/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[6/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[7/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[8/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[9/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[10/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[11/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[12/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[13/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[14/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[15/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[16/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[17/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[18/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[19/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+[20/20] [chromium] › board.spec.ts:23:5 › is operable by keyboard alone, with a visible focus indicator
+  20 passed (3.7s)

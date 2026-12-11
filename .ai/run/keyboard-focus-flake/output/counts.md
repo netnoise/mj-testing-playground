@@ -28,3 +28,17 @@ Passing Tabs landed between 24 and 106 ms, so timing alone doesn't separate the 
 
 CPU throttling slows the Tab's handling as much as the render, so it doesn't open the gap. Delaying only the timers that
 zoneless Angular's first change detection waits on does: 40 of 40 fail, all with `All` unrendered at the Tab.
+
+## The fix, and the first fix that was wrong
+
+| Wait before the first Tab | Natural, 5×20 parallel + 3×20 `--workers=1` | Forced (`PROBE_DELAY_RENDER_MS=300`), 2×20 |
+|---|---|---|
+| none (before) | 33 / 140 failed (probe) | 40 / 40 failed |
+| the `<h1>` (the brief's default) | 0 / 160 failed (`heading-wait/`) | **40 / 40 failed** (`heading-wait/`) |
+| the `All` filter visible (shipped) | 0 / 160 failed | 0 / 40 failed |
+
+The heading wait passed every natural run and still failed every forced one. At the Tab, the board held its `<header>`
+(with the `<h1>`), but `@switch (status())`'s content wasn't drawn yet: only its comment anchors were there
+(`boardHtml` in the probe output). The heading wait only worked naturally because its own round trip gave the second
+render time to happen. The forced rows run the probe's copy of the test with the same wait (`PROBE_WITH_FIX`), not
+`board.spec.ts` itself.

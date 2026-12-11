@@ -34,6 +34,8 @@ test.beforeEach(async ({ page }) => {
         w['probeAtTab'] = {
           allRendered: !!document.querySelector('app-board .filters button'),
           boardRendered: !!document.querySelector('app-board'),
+          headingRendered: !!document.querySelector('app-board h1'),
+          boardHtml: document.querySelector('app-board')?.innerHTML.slice(0, 300) ?? null,
           msSinceNavStart: Math.round(performance.now()),
         };
       },
@@ -51,11 +53,13 @@ test.afterEach(async ({ page }, info) => {
 test('probe: is operable by keyboard alone (first focus check)', async ({ page }) => {
   await page.goto('/board');
   // PROBE_WITH_FIX applies the same wait the fix adds to board.spec.ts, so the forced race can be run against both.
-  if (process.env['PROBE_WITH_FIX']) {
+  const allFilter = page.getByRole('button', { name: /^All/ });
+  if (process.env['PROBE_WITH_FIX'] === 'heading') {
     await expect(page.getByRole('heading', { level: 1, name: 'Incident Board' })).toBeVisible();
+  } else if (process.env['PROBE_WITH_FIX']) {
+    await expect(allFilter).toBeVisible();
   }
 
   await page.keyboard.press('Tab');
-  const allFilter = page.getByRole('button', { name: /^All/ });
   await expect(allFilter).toBeFocused();
 });
