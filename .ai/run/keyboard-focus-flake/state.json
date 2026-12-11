@@ -15,7 +15,7 @@
   "max_files": 30,
   "max_minutes": 90,
   "files_touched": [
-    "e2e/focus-probe.spec.ts"
+    "e2e/board.spec.ts"
   ],
   "type": "feature",
   "revisions": [
