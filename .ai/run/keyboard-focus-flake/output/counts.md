@@ -16,5 +16,5 @@ records inside the page, on the first Tab keydown, whether `app-board .filters b
 
 Cross-tab over all 140: **33 failed, every one with `All` not rendered at the Tab and focus left on `BODY`; 107 passed,
 every one with `All` rendered and focus on a `BUTTON`.** In every repeat `<app-board>` itself already existed: the router had
-created the host element, but the board's template hadn't been drawn yet. Failing Tabs landed 25–41 ms after navigation start.
-Passing Tabs landed between 28 and 106 ms, so timing alone doesn't separate the two; only whether the template was drawn does.
+created the host element, but the board's template hadn't been drawn yet. Failing Tabs landed 21–44 ms after navigation start.
+Passing Tabs landed between 24 and 106 ms, so timing alone doesn't separate the two; only whether the template was drawn does.
