@@ -85,8 +85,13 @@ sh .ai/harness/hook-test.sh
 [ "$TIER" = "full" ] && { echo "verify: OK (full)"; exit 0; }
 
 # smoke and deep serve the production build on 4200 and refuse to reuse a server
-# (playwright.config.ts, under HARNESS_DEEP): a dev server already there fails the
+# (e2e/playwright.config.ts, under HARNESS_DEEP): a dev server already there fails the
 # gate with Playwright's own message, so say what is wrong before spending a build.
+# The same goes for the e2e package, which carries Playwright and its browser.
+if [ ! -d e2e/node_modules/@playwright/test ]; then
+  echo "verify: PREFLIGHT FAIL - the e2e package is not installed; run npm --prefix e2e ci" >&2
+  exit 1
+fi
 if command -v lsof >/dev/null 2>&1 && lsof -iTCP:4200 -sTCP:LISTEN >/dev/null 2>&1; then
   echo "verify: PREFLIGHT FAIL - port 4200 is in use; smoke and deep need it free (run ng serve --port 4300 instead)" >&2
   exit 1
@@ -94,7 +99,7 @@ fi
 
 npm run build
 # smoke/deep both drive the PRODUCTION build (dist/), not `ng serve` -
-# HARNESS_DEEP points playwright.config.ts's webServer at e2e/serve-dist.mjs
+# HARNESS_DEEP points e2e/playwright.config.ts's webServer at e2e/serve-dist.mjs
 # and disables server reuse, so a green run here means what `npm run build`
 # produced actually executed in a real browser, not a dev server of
 # possibly unknown provenance.
@@ -106,7 +111,7 @@ export HARNESS_DEEP=1
 # breaks only when the app is actually broken, which is what makes it
 # cheap enough to sit inside the fix loop (see implement.md) rather than
 # only at hand-back.
-npx playwright test e2e/smoke.spec.ts --reporter=line
+npm --prefix e2e test -- smoke.spec.ts --reporter=line
 [ "$TIER" = "smoke" ] && { echo "verify: OK (smoke, build + generic runtime oracle)"; exit 0; }
 
 # deep adds the feature-driving spec (app.spec.ts): a real acceptance test,
@@ -114,10 +119,10 @@ npx playwright test e2e/smoke.spec.ts --reporter=line
 # table for why the two are kept separate.
 # smoke.spec.ts already ran above; run everything else. Listed by glob so a new
 # spec is picked up without editing this file.
-DEEP_SPECS=$(ls e2e/*.spec.ts | grep -v '/smoke\.spec\.ts$' || true)
+DEEP_SPECS=$(cd e2e && ls *.spec.ts | grep -v '^smoke\.spec\.ts$' || true)
 if [ -n "$DEEP_SPECS" ]; then
   # deliberate word-splitting: spec paths contain no spaces
-  npx playwright test $DEEP_SPECS --reporter=line
+  npm --prefix e2e test -- $DEEP_SPECS --reporter=line
 fi
 
 # --- door-7 disclosure check (workstream R3) ------------------------------
