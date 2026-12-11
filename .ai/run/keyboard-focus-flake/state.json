@@ -14,7 +14,9 @@
   ],
   "max_files": 30,
   "max_minutes": 90,
-  "files_touched": [],
+  "files_touched": [
+    "e2e/focus-probe.spec.ts"
+  ],
   "type": "feature",
   "revisions": [
     {

@@ -1,2 +1,3 @@
 - 18:35Z intent: probe spec e2e/focus-probe.spec.ts - the keyboard test body unchanged, plus an init script recording whether the All filter existed at the first Tab keydown; 100+ repeats
 - 18:38Z result: 140 probe repeats, 33 failed / 107 passed; failures == All not rendered at Tab (33/33), passes == rendered (107/107). <app-board> host always present. --workers=1 failed more (25/40) than parallel (8/100). output/counts.md
+- 18:40Z result: forced race. CPU throttle x6: 0/40 fail (doesn't force it). Delaying the first second's setTimeout/rAF by 300 ms: 40/40 fail, all unrendered at Tab. Next: the fix in board.spec.ts
