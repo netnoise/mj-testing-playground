@@ -28,8 +28,10 @@ Decision [`0007-go-event-generator.md`](../../../.ai/decisions/0007-go-event-gen
 adds a Go service behind the Node BFF: one goroutine per simulated incident
 monitor, each misbehaving on its own schedule, fanning concurrently into the
 event stream that makes the board's "live" data actually live. Angular never
-calls it, and neither does MSW — the fake keeps faking the BFF's contract
-directly, so the real path (Go &rarr; BFF) and the fake path (MSW) stay
+calls it, and neither does the fake BFF — a small Node server that fakes the
+BFF's contract directly (decision
+[`0009`](../../../.ai/decisions/0009-fake-backend-server-not-msw.md), which
+replaced MSW) — so the real path (Go &rarr; BFF) and the fake path stay
 independent of each other. Not yet built; see §05 and §06 of the write-up for
 the reasoning and the diagram. Per decision 0008 it comes **after** the first
 measured frontend finding and the scripted-fake scenarios, not before them
