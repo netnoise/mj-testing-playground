@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "done",
   "opened_by": "open-run.sh",
   "started_at": "2026-12-11T18:02:38.228Z",
   "base_commit": "8a1b696ee77215e6a4ee077c363f816cbea1ce3c",
@@ -31,5 +31,6 @@
     "playwright-report/index.html",
     "test-results/.last-run.json"
   ],
-  "type": "feature"
+  "type": "feature",
+  "head_commit": "cf7ebc02ee0ec8a6c4e9a1d436e39e6336cba9f5"
 }
