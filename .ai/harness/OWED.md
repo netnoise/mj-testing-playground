@@ -27,6 +27,9 @@ an entry when they find one; a human strikes it when applied.
   hook fires for that tool. Human's call whether mid-run pairing should stay possible.
 - **`.claude/settings.local.json` in `GATE_SCOPE`.** It holds the permission allowlist; an agent
   widening it is door 7's shape. `gateDiff` can't see it (gitignored), only the direct Edit block would.
+- **A protected file renamed out of scope is invisible.** `gateDiff` uses `git diff --name-only`,
+  which reports a rename under its new path only (`.ai/run/e2e-package/door-crossings.md`, last
+  section). Sketch: `--no-renames`. Trigger: a gate-scope file is moved again.
 - **Spike mode** (a throwaway worktree with no run ceremony). Trigger: the first time something
   genuinely throwaway is blocked by the run ceremony. If built: the worktree goes outside the repo
   (the ruler counts untracked files), and it must refuse to start while a run is `active`.

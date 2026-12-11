@@ -597,12 +597,12 @@
     <div class="sec-label">05 &nbsp;Control</div>
     <h2>The backend is a control variable &mdash; and something has to make it noisy</h2>
     <p>
-      One real Node BFF, plus MSW handlers implementing the same contract. Run the identical suite
-      against both. The suite <strong>must not be able to tell them apart</strong> &mdash; and when it can,
+      One real Node BFF, plus a fake BFF &mdash; a small Node server &mdash; implementing the same
+      contract (<code>.ai/decisions/0009</code>, which replaced MSW). Run the identical suite against both. The suite <strong>must not be able to tell them apart</strong> &mdash; and when it can,
       you've located implementation coupling you didn't know you had.
     </p>
     <figure>
-      <svg viewBox="0 0 880 260" role="img" aria-label="A Go event generator, running one goroutine per simulated monitor, feeds the Node BFF with live incident events and injected faults. The Angular test suite runs against a switch that selects either that real Node BFF or MSW fake handlers implementing the same contract; MSW never talks to the Go generator. If the suite can tell which backend is serving, it is coupled to the implementation rather than the contract.">
+      <svg viewBox="0 0 880 260" role="img" aria-label="A Go event generator, running one goroutine per simulated monitor, feeds the Node BFF with live incident events and injected faults. The Angular test suite runs against a switch that selects either that real Node BFF or a fake BFF, a small Node server implementing the same contract; the fake never talks to the Go generator. If the suite can tell which backend is serving, it is coupled to the implementation rather than the contract.">
         <defs>
           <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
@@ -623,11 +623,11 @@
           <text x="316" y="107" font-size="10" fill="currentColor" opacity="0.6" font-family="IBM Plex Mono, monospace">real latency, real 500s</text>
 
           <rect x="300" y="178" width="190" height="56" fill="none" stroke="currentColor" stroke-opacity="0.6"/>
-          <text x="316" y="203" font-size="12" fill="currentColor">MSW handlers</text>
-          <text x="316" y="221" font-size="10" fill="currentColor" opacity="0.6" font-family="IBM Plex Mono, monospace">fault injection on demand</text>
+          <text x="316" y="203" font-size="12" fill="currentColor">fake BFF (Node)</text>
+          <text x="316" y="221" font-size="10" fill="currentColor" opacity="0.6" font-family="IBM Plex Mono, monospace">faults by scenario cookie</text>
 
           <rect x="286" y="52" width="218" height="194" fill="none" stroke="var(--accent)" stroke-dasharray="4 4"/>
-          <text x="395" y="157" font-size="11" text-anchor="middle" fill="var(--accent)" font-family="IBM Plex Mono, monospace">same OpenAPI contract</text>
+          <text x="395" y="157" font-size="11" text-anchor="middle" fill="var(--accent)" font-family="IBM Plex Mono, monospace">same contract</text>
 
           <rect x="600" y="116" width="272" height="66" fill="none" stroke="currentColor"/>
           <text x="616" y="142" font-size="12" font-weight="600" fill="currentColor">Can the suite tell which?</text>
@@ -646,8 +646,10 @@
         Two runtimes give the same contract-coupling finding four would. The fake earns its place by
         doing what the real one can't on demand: 500s, 3-second latency, out-of-order streams, a
         half-written response. The Go generator earns a separate place: it's what makes the <em>real</em>
-        path noisy enough to be worth testing against, and MSW is drawn deliberately outside its box
-        &mdash; the fake fakes the BFF's output directly and never talks to Go at all.
+        path noisy enough to be worth testing against, and the fake is drawn deliberately outside its box
+        &mdash; it fakes the BFF's output directly and never talks to Go at all. The app can't tell which
+        one answers: it calls <code>/api</code> on its own origin, the server in front proxies to one or
+        the other, and a spec picks a fake scenario with a cookie the real BFF ignores.
       </figcaption>
     </figure>
     <p>
@@ -693,7 +695,7 @@
       <div>
         <dt>Contract</dt>
         <dd>
-          <b>Node BFF + MSW, one contract, two runtimes</b>
+          <b>Node BFF + a fake BFF server, one contract, two runtimes</b>
           <span>Kotlin stays out entirely &mdash; a third implementation of the same contract is upkeep
           without a new finding. Go was ruled out here for the same reason, then re-entered with a
           different job (below): it's not a second backend, it's what feeds the first one.</span>
@@ -730,6 +732,13 @@
       (<code>.ai/decisions/0008</code>). The earlier version put the Go generator before the first
       planted defect.
     </p>
+    <p>
+      <strong>As of 2026-12-11, steps 1&ndash;5 are done</strong>, with five recorded findings, and
+      acknowledge-with-rollback runs against an in-app fake. Step 6 changed with
+      <code>.ai/decisions/0009</code>: the fake is a small Node server, not MSW. Step 6 now starts by
+      re-running the recorded findings, because the switch to HTTP rewrites the code their mutation
+      patches apply to.
+    </p>
     <ol class="build">
       <li>
         <b>Modern baseline, old one kept</b>
@@ -763,13 +772,22 @@
         This is where milestone one ends.</span>
       </li>
       <li>
-        <b>A fake that can fail</b>
-        <span>A failed acknowledgment with rollback, run against a controlled MSW fake. Then the real
-        Node BFF behind the same contract, with the same scripted scenarios run against both.</span>
+        <b>A fake that can fail, behind a real network boundary</b>
+        <span>First, replay every recorded finding on the e2e package's pinned browser while its
+        mutation patches still apply. Then build the contract and the fake BFF, a zero-dependency Node
+        server whose scenarios a spec picks with a cookie, without touching the app. Then switch the
+        board to HTTP: <code>/api</code> proxied to the fake, Jest on Angular's
+        <code>HttpTestingController</code> with the same fixtures, and the app's <code>?scenario=</code>
+        seam retired. Re-run the failed-acknowledgment finding against the HTTP build.</span>
       </li>
       <li>
         <b>Findings route</b>
         <span>Render recorded finding data, once there is more than one true result to show.</span>
+      </li>
+      <li>
+        <b>The real Node BFF, one contract suite</b>
+        <span>The real BFF behind the same contract, with one contract suite run against it and the
+        fake. A spec that can tell them apart has found coupling.</span>
       </li>
       <li>
         <b>Event generator, when it answers a question</b>
@@ -791,7 +809,7 @@
     <p>Three things in this plan an agent can't do alone under your own harness rules.</p>
     <div class="door">
       <div class="tag">door 1</div>
-      <div><b>Every dependency, from step 1 onward.</b> The Angular major bump, Testing Library, MSW, axe,
+      <div><b>Every dependency, from step 1 onward.</b> The Angular major bump, Testing Library, axe,
       Stryker, and the Go module itself (<code>go.mod</code>, its own toolchain version) &mdash; each is a
       one-way door under <code>.ai/HARNESS.md</code>. They want stating and deciding, not asking.</div>
     </div>
@@ -810,7 +828,7 @@
   </section>
 
   <footer>
-    Klaxon Testing Lab &middot; rebuild proposal &middot; supersedes the Suite Console draft &middot; adds the Go event generator &middot; claims corrected to hypotheses and evidence (0008) &middot; 2026-09-18
+    Klaxon Testing Lab &middot; rebuild proposal &middot; supersedes the Suite Console draft &middot; adds the Go event generator &middot; claims corrected to hypotheses and evidence (0008) &middot; 2026-09-18 &middot; fake backend is a Node server, not MSW, and build sequence updated (0009) &middot; 2026-12-11
   </footer>
 </div>
 </body>
