@@ -8,9 +8,26 @@ a dashboard — is recorded in
 [`.ai/decisions/0006-klaxon-concept-and-views.md`](../../../.ai/decisions/0006-klaxon-concept-and-views.md).
 This directory holds the visual reference; that decision record holds the why.
 
-**Nothing in `src/` reflects this yet.** These are design artifacts only — no
-Angular code, no BFF, no Go service exists. The regeneration onto a modern
-Angular baseline (decision 0006, item 2) is a separate, not-yet-started run.
+**The board exists; the backend doesn't yet.** `src/app/board/` is the
+Klaxon board on Angular 21, fed by an in-app fixture. No BFF, fake BFF or Go
+service exists yet. These files are the visual reference the board was built
+from.
+
+## Build sequence, as of 2026-12-11
+
+Milestone 1 is done, and five findings are recorded (below). Decision
+[`0009`](../../../.ai/decisions/0009-fake-backend-server-not-msw.md) replaced
+MSW with a small Node fake BFF, and the next steps follow from it:
+
+1. Replay the recorded findings on the e2e package's pinned browser, while
+   their mutation patches still apply to the current code.
+2. Build the contract and the fake BFF server, with cookie-chosen scenarios
+   and no app change.
+3. Switch the board to HTTP, retire the `?scenario=` seam, and re-run the
+   failed-acknowledgment finding against it.
+
+The Findings route, the real BFF with one contract suite, and the Go
+generator come after that. The full order is §07 of the write-up.
 
 ## Write-up
 
